@@ -23,3 +23,12 @@ dist-ssr
 *.sln
 *.sw?
 .env
+# Ignorer tout fichier en dehors du dépôt
+../../*
+
+# Ignorer les fichiers système Windows
+ntuser.dat*
+Thumbs.db
+desktop.ini
+
+
